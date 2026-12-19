@@ -1,0 +1,9 @@
+﻿target/
+dbt_packages/
+logs/
+.env
+.env.local
+profiles.yml
+*.duckdb
+*.duckdb.wal
+__pycache__/
