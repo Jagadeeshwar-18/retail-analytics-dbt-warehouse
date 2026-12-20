@@ -1,9 +1,9 @@
-name: 'jaffle_shop'
+name: 'retail_analytics'
 
 config-version: 2
 version: '0.1'
 
-profile: 'jaffle_shop'
+profile: 'retail_analytics'
 
 model-paths: ["models"]
 seed-paths: ["seeds"]
@@ -14,13 +14,13 @@ macro-paths: ["macros"]
 target-path: "target"
 clean-targets:
     - "target"
-    - "dbt_modules"
+    - "dbt_packages"
     - "logs"
 
 require-dbt-version: [">=1.0.0", "<2.0.0"]
 
 models:
-  jaffle_shop:
+  retail_analytics:
       materialized: table
       staging:
         materialized: view
